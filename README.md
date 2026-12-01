@@ -151,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview - Created using [
 | [0067-add-binary](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/0067-add-binary) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0507-perfect-number](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/0507-perfect-number) |
+| [1201-ugly-number-iii](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1201-ugly-number-iii) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2409-count-days-spent-together](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/2409-count-days-spent-together) |
@@ -260,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview - Created using [
 ## Binary Search
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1201-ugly-number-iii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3934-smallest-unique-subarray](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/3934-smallest-unique-subarray) |
 ## Matrix
@@ -320,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview - Created using [
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Rolling Hash
 |  |
@@ -333,4 +336,24 @@ A collection of LeetCode questions to ace the coding interview - Created using [
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/3934-smallest-unique-subarray) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
