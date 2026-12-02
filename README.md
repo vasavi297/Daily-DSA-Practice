@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview - Created using [
 | [0506-relative-ranks](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/0506-relative-ranks) |
 | [0692-top-k-frequent-words](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/0692-top-k-frequent-words) |
 | [0977-squares-of-a-sorted-array](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/0977-squares-of-a-sorted-array) |
+| [1202-smallest-string-with-swaps](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1254-number-of-closed-islands](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1254-number-of-closed-islands) |
 | [1357-apply-discount-every-n-orders](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1357-apply-discount-every-n-orders) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview - Created using [
 | [0506-relative-ranks](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/0506-relative-ranks) |
 | [0692-top-k-frequent-words](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/0692-top-k-frequent-words) |
 | [0977-squares-of-a-sorted-array](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/0977-squares-of-a-sorted-array) |
+| [1202-smallest-string-with-swaps](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1710-maximum-units-on-a-truck](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1710-maximum-units-on-a-truck) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -81,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview - Created using [
 | [0290-word-pattern](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/0290-word-pattern) |
 | [0496-next-greater-element-i](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/0496-next-greater-element-i) |
 | [0692-top-k-frequent-words](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/0692-top-k-frequent-words) |
+| [1202-smallest-string-with-swaps](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1357-apply-discount-every-n-orders) |
 | [2747-count-zero-request-servers](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/2747-count-zero-request-servers) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -101,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview - Created using [
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1021-remove-outermost-parentheses) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [1202-smallest-string-with-swaps](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/2409-count-days-spent-together) |
@@ -272,15 +276,18 @@ A collection of LeetCode questions to ace the coding interview - Created using [
 ## Depth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1254-number-of-closed-islands) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1254-number-of-closed-islands) |
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1254-number-of-closed-islands) |
 ## Quicksort
 |  |
