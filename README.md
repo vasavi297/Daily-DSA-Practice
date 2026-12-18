@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview - Created using [
 | [1710-maximum-units-on-a-truck](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1710-maximum-units-on-a-truck) |
 | [1882-process-tasks-using-servers](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1882-process-tasks-using-servers) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
+| [1992-find-all-groups-of-farmland](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/2295-replace-elements-in-an-array) |
@@ -305,17 +306,20 @@ A collection of LeetCode questions to ace the coding interview - Created using [
 | ------- |
 | [0036-valid-sudoku](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/0036-valid-sudoku) |
 | [1254-number-of-closed-islands](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1992-find-all-groups-of-farmland) |
 ## Depth-First Search
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1992-find-all-groups-of-farmland) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1992-find-all-groups-of-farmland) |
 ## Union-Find
 |  |
 | ------- |
