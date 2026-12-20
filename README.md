@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview - Created using [
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [1992-find-all-groups-of-farmland](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/2301-match-substring-after-replacement) |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview - Created using [
 | [1021-remove-outermost-parentheses](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1021-remove-outermost-parentheses) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/2104-sum-of-subarray-ranges) |
 | [3174-clear-digits](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/3174-clear-digits) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
@@ -277,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview - Created using [
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/0496-next-greater-element-i) |
+| [2104-sum-of-subarray-ranges](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/2104-sum-of-subarray-ranges) |
 ## Enumeration
 |  |
 | ------- |
