@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview - Created using [
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1254-number-of-closed-islands](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1254-number-of-closed-islands) |
 | [1357-apply-discount-every-n-orders](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1357-apply-discount-every-n-orders) |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1652-defuse-the-bomb](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1652-defuse-the-bomb) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview - Created using [
 | [0165-compare-version-numbers](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/0165-compare-version-numbers) |
 | [0455-assign-cookies](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/0455-assign-cookies) |
 | [0977-squares-of-a-sorted-array](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/0977-squares-of-a-sorted-array) |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/3884-first-matching-character-from-both-ends) |
@@ -79,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview - Created using [
 | [0692-top-k-frequent-words](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/0692-top-k-frequent-words) |
 | [0977-squares-of-a-sorted-array](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/0977-squares-of-a-sorted-array) |
 | [1202-smallest-string-with-swaps](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1202-smallest-string-with-swaps) |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1710-maximum-units-on-a-truck](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1710-maximum-units-on-a-truck) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -310,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview - Created using [
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1201-ugly-number-iii) |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3934-smallest-unique-subarray](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/3934-smallest-unique-subarray) |
 ## Matrix
