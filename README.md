@@ -187,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview - Created using [
 | [0067-add-binary](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/0067-add-binary) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0507-perfect-number](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/0507-perfect-number) |
+| [0672-bulb-switcher-ii](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1201-ugly-number-iii) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -272,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview - Created using [
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/0067-add-binary) |
+| [0672-bulb-switcher-ii](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/0672-bulb-switcher-ii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Simulation
 |  |
@@ -325,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview - Created using [
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1254-number-of-closed-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1992-find-all-groups-of-farmland) |
@@ -332,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview - Created using [
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1254-number-of-closed-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1992-find-all-groups-of-farmland) |
