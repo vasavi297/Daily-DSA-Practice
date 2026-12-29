@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview - Created using [
 | [2747-count-zero-request-servers](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/2747-count-zero-request-servers) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3693-climbing-stairs-ii](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/3693-climbing-stairs-ii) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -217,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview - Created using [
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3693-climbing-stairs-ii](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -280,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview - Created using [
 | ------- |
 | [0067-add-binary](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/0067-add-binary) |
 | [0672-bulb-switcher-ii](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/0672-bulb-switcher-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Simulation
 |  |
@@ -376,6 +379,7 @@ A collection of LeetCode questions to ace the coding interview - Created using [
 ## Graph Theory
 |  |
 | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
@@ -427,4 +431,12 @@ A collection of LeetCode questions to ace the coding interview - Created using [
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/1201-ugly-number-iii) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/vasavi297/Daily-DSA-Practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
